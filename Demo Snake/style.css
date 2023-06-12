@@ -1,0 +1,63 @@
+body {
+    background-color: #9EF3AC;
+    text-align: center;
+}
+
+
+#gameContainer { 
+    width: 40vw;
+    height: 40vw;
+    margin: 1vw auto;
+    background-color: 	#48D1CC;
+    border: solid 10px 	#2F4F4F;
+    border-radius: 10px;
+    box-shadow: 0px 0px 20px 3px blue;
+
+}
+
+.gameBoardPixel {
+    width: 1vw;
+    height: 1vw;
+    border-radius: 10px;
+    float: left;
+    outline: 1px solid red;
+}
+
+.food { 
+    background-color: purple;
+    box-shadow: 0 0 10px magenta;
+
+
+}
+
+.snakeBodyPixel {
+    background-color: yellow;
+    box-shadow: 0 0 5px yellowgreen;
+
+}
+
+#scoreContainer {
+    width: 40vw;
+    display: flex;
+    margin: auto;
+    justify-content: space-around;
+}
+
+
+.scoreBoard { 
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bold;
+    border-radius: 13px;
+    border: solid 5px blue;
+    color: white;
+    background-color: lightgreen;
+    display: inline-block;
+    padding: 8px;
+    width: 40%;
+    box-shadow: 0px 0px 20px 3px yellow;
+}
+
+#onScreenController { 
+    display: None;
+
+}
